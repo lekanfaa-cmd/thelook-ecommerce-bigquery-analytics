@@ -1,0 +1,7 @@
+# running the analysis on BigQuery
+google-cloud-bigquery>=3.11
+db-dtypes>=1.1
+pandas>=2.0
+# local tests (BigQuery SQL transpiled to DuckDB)
+sqlglot>=30.0
+duckdb>=1.1
